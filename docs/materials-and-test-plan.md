@@ -1,17 +1,38 @@
-Arduino Uno
+# Sensor Comparison Test Materials
 
-HC-SR04 ultrasonic sensor
-https://www.sparkfun.com/ultrasonic-distance-sensor-hc-sr04.html?srsltid=AY6E9623agEBhFuYTphyfI_pArcyDW8bP6Te7MmS-ZYQ-3-1RixcQ9TB        can be purchased for ~5 dollars on Sparkfun
+## Hardware
 
-VL53L1X time-of-flight sensor
-https://www.adafruit.com/product/3967?srsltid=AYCX9vLBD9Pq23_s9_VxdIIFe9XxNBLkg0DUdA9QBqgyKEl9xtZQv6RN_JU        can be purchased for ~15 dollars on Adafruit
+- Arduino Uno
+- HC-SR04 ultrasonic sensor
+  - ~\$5
+  - [SparkFun product page](https://www.sparkfun.com/products/15569)
+- VL53L1X time-of-flight sensor
+  - ~\$15
+  - [Adafruit product page](https://www.adafruit.com/product/3967)
+- Sharp GP2Y0A21YK0F infrared sensor
+  - ~\$9
+  - [Amazon listing](https://www.amazon.com/dp/B07X3GZHNT)
+- Breadboard
+- Jumper wires
+- Angle jig
+- Sensor mounting assembly
+- USB cable
+- Multimeter
 
-Sharp GP2Y0A21YK0F infrared sensor
-https://www.amazon.com/clp/B07X3GZHNT?lv=shuf&channelId=500        can be purchased for ~9 dollars on Amazon
+## Test Surfaces
 
-Breadboard + jumper wires
+| Surface | Condition |
+|---|---|
+| Cardboard | Flat, plain |
+| Acrylic | Flat, clean |
+| Foam | Flat, uncompressed |
+| Cloth | Flat, stretched |
+| Bare aluminum | Flat, clean |
+| Matte black paper | Flat, uncreased |
 
-Angle jig + sensor mount
+## Test Notes
 
-Test Surfaces
-cardboard, acrylic, foam, cloth, bare aluminum, matte black paper
+- Record the sensor distance range, measurement variance, and response time.
+- Test each surface under consistent lighting and environmental conditions.
+- Verify that the angle jig holds the sensor at each test angle consistently.
+- Repeat measurements at least three times and report averages.
