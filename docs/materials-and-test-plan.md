@@ -75,14 +75,12 @@ Record the following for every sensor and surface combination:
 - Actual distance
 - Measured distance
 - Repeated trial number
-- Environmental temperature
 - Lighting conditions
 - Time of measurement
-- Any setup notes or observed errors
+- Any setup notes or observed errors such as dropout rate
 
-Record at least three or five trials at each distance and calculate:
+Record at least thirty trials at each distance and calculate:
 
-- Average measured distance
 - Absolute error
 - Percent error
 - Standard deviation
