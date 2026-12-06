@@ -27,7 +27,7 @@ Compare the HC-SR04, VL53L1X, and Sharp GP2Y0A21YK0F distance sensors across sev
 - Performance may vary with soft, angled, or sound-absorbing surfaces.
 - Can be purchased for approximately $5 on SparkFun.
 
-Product page: https://www.sparkfun.com/ultrasonic-distance-sensor-hc-sr04.html
+Product page: https://a.co/d/07wVrgAt
 
 ### VL53L1X Time-of-Flight Sensor
 
