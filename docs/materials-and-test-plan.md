@@ -49,10 +49,10 @@ Product page: https://www.amazon.com/clp/B07X3GZHNT
 
 - Cardboard
 - Acrylic
-- Foam
+- Wood
 - Cloth
-- Bare aluminum
-- Matte black paper
+- Bare aluminum (aluminum foil)
+- Matte colored paper
 
 ## Test Jig Requirements
 
